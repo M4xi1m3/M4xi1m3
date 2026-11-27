@@ -14,11 +14,11 @@
 
 #### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Slothax: It gets even better](https://m4xi1m3.github.io//slothax/)
 - [Reinventing debugging on the Numworks](https://m4xi1m3.github.io//Numworks-picoprobe/)
 - [Screenhax: The obvious bug that led to the creation of Phi](https://m4xi1m3.github.io//screenhax/)
 - [How Numworks killed third-party development - a technical approach](https://m4xi1m3.github.io//Numworks-lock/)
 - [How Windows almost drove me crazy.](https://m4xi1m3.github.io//Windows-rant/)
-- [Micmost: how a .git folder can get your consumers’ data leaked.](https://m4xi1m3.github.io//Micmost-git-leak/)
 <!-- BLOG-POST-LIST:END -->
 
 [more blog posts...][website]
